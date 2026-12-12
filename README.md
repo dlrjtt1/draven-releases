@@ -8,7 +8,7 @@ no licence key, no trial limit. There are no sales, donations or advertising.
 
 - Download: see [Releases](https://github.com/dlrjtt1/draven-releases/releases)
 - Installation notes, terms of use and third-party notices:
-  https://dlrjtt1.github.io/researcher-site/draven.html
+  https://dlrjtt1.github.io/labo1557/draven.html
 
 This repository holds release files only; the source code is not published here.
 The installers are not code-signed yet; see the installation notes for the
